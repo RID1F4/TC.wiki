@@ -66,7 +66,7 @@ Deshalb poste ihn als Text, in etwa so: http: - - i61.tinypic_com/30uaaol.png
 .
 
   
-**Other resources with pictures:  **   
+**Other resources with pictures:**   
 http://www.wikihow.com/Post-a-Screenshot-in-the-Forums  
 http://www.aeriagames.com/forums/en/viewtopic.php?t=1565867  
 http://www.computerhope.com/forum/index.php?topic=61232.0  
