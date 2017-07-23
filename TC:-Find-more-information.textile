@@ -1,0 +1,61 @@
+
+More information and how-tos' can befound in the Wiki: 
+
+http://www.ghisler.ch/wiki/index.php/Main_Page
+
+Topics
+
+About Total Commander: History, Screenshots, Files, etc...
+FAQ - Frequently asked questions.
+Known bugs and workarounds
+Known version-lasting bugs without workaround
+Tutorials - Step by step instructions for certain tasks.
+List of internal functions - Functions that work out of the box.
+Plugins expanding the functionality.
+List of 64-bit plugins and addons
+Useful tools to be used with Total Commander
+Configuration: Adapt Total Commander.
+Look and Feel modifications.
+Community portal - Links to Total Commander related websites, forums, etc.
+Developer's corner - Information for addons/plugins developers.
+Ideas and suggestions
+http://www.ghisler.ch/wiki/index.php/Ini-settings
+
+
+Also the HISTORY.txt and the Forum are great source of Information, as many is mentioned only there.
+
+
+-------------------------------------------
+
+Mehr Informationen und Anleitungen findet Ihr im Wiki: 
+
+http://www.ghisler.ch/wikide/index.php/Hauptseite
+
+Verfügbare Kategorien
+
+Über Total Commander: Geschichte, Bildschirmfotos, Dateien, etc...
+FAQ: Häufig gestellte Fragen
+Bekannte Fehler und Behelfslösungen
+Anleitungen: Schritt für Schritt Anleitungen für bestimmte Aufgaben
+Interne Funktionen die zum Basispaket gehören.
+Plugins erweitern die Funktionalität
+Liste von 64bit PlugIns für den TC64
+Nützliche Werkzeuge zur Benutzung mit dem Total Commander
+Konfiguration: Total Commander anpassen
+Tc32/Tc64 Konfiguration: "RedirectSection" und "PROCESSOR_ARCHITECTURE"
+Look and Feel Modifikationen
+Weblinks zu Seiten die irgendwie mit Total Commander zusammenhängen
+Ideen und Vorschläge im Überblick: Funktionen, die Total Commander noch nicht hat.
+http://www.ghisler.ch/wikide/index.php/Ini-Einstellungen
+
+
+Auch die HISTORY.txt und das Forum sind voll mit Informationen, vieles wurde nur dort erklärt.
+
+
+-------------------------------------------
+
+
+Old Tutorial from User Clo (Claude Charries †)
+e.g. here: http://marmouset.atspace.com/helptc/
+Last update: September, 25, 2009.
+
