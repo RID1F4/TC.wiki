@@ -16,12 +16,14 @@ click at the bottom right corner to resize the background,
 use from now on this smaller picture.  
 }  
 - save your art as PNG to your desktop (or into the Pictures folder) as "forum.png"  
+
 6.) Open your web browser and browse to http://tinypic.com/ (or others, see below)
 - select your file "forum.png" and press the [Upload] button.  
 - look for the generated link, either one off:  
 ** for forum: Image: http://i61.tinypic.com/30uaaol.png  
 ** or the direct link: http://i61.tinypic.com/30uaaol.png  
 - copy the link to clipboard.  
+
 7.) Paste that link to the forum between img tags (see at top of your post for the button).  
 
 If you are new you may not be allowed to post links.  
@@ -46,21 +48,25 @@ klicke in die untere, rechte Ecke um den Hintergrund zu verkleinern,
 verwende nun dieses kleinere Bild.  
 }  
 - speichere deine Kunst als PNG auf deinem Desktop (oder im Bilder-Ordner) als "forum.png"  
+
 6.) Öffne den Web-Browser und gehe zu http://tinypic.com/  
 - wähle deine "forum.png" Datei aus und drücke den [Upload]-Knopf.  
 - suche den generierten Link, entweder den  
 ** für Forums: Image: http://i61.tinypic.com/30uaaol.png  
 ** oder den direct link: http://i61.tinypic.com/30uaaol.png  
 - Kopiere diesen Link in die Zwischenablage.  
+
 7.) Füge diesen Link im Forum zwischen **img **Tags ein (Suche über deinem Post nach dem Knopf).  
 
 Wenn du neu bist, darfst du eventuell noch keine Links posten.   
 Deshalb poste ihn als Text, in etwa so: http: - - i61.tinypic_com/30uaaol.png
 
+.
 
+.
 
-
-**Other resources with pictures:  **
+  
+**Other resources with pictures:  **   
 http://www.wikihow.com/Post-a-Screenshot-in-the-Forums  
 http://www.aeriagames.com/forums/en/viewtopic.php?t=1565867  
 http://www.computerhope.com/forum/index.php?topic=61232.0  
